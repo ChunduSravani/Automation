@@ -5,7 +5,7 @@ test("Verify all products are displayed",async({page})=>{
 
     const product=new products(page,expect);
     await product.navigateToProductsPage();
-    
+
     await expect(page).toHaveTitle("Test Automation Playground");
     await expect(page).toHaveURL(/products/);
 
