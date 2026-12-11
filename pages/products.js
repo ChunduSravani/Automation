@@ -13,8 +13,7 @@ export class products {
         this.addToWhishlist = page.locator("//button[@aria-label='Add to wishlist']");
         this.addToCart = page.locator("//button[text()='Add to cart']");
         this.cart = page.locator("//span[text()='Cart']");
-        this.cartProducts = page.locator("tbody")
-
+        this.cartProducts = page.locator("tbody");
     }
 
     async navigateToProductsPage() {
